@@ -1,0 +1,6 @@
+# binarios y temporales del entorno C± de la UNED
+*.exe
+*.o
+*.layout
+*.depend
+res*.txt
