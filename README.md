@@ -1,7 +1,6 @@
 # Fundamentos de Programación — UNED
 
-Ejercicios y prácticas de la asignatura **Fundamentos de Programación** (UNED, curso
-2026/27), escritos en **C±**.
+Ejercicios y prácticas de la asignatura **Fundamentos de Programación** (UNED), escritos en **C±**.
 
 ---
 
@@ -95,11 +94,6 @@ de C++ estándar. Al revés no: código que `g++` acepta sin problema puede ser 
 por el precompilador de la UNED.
 
 ---
-
-## Nota sobre los datos personales
-
-Las prácticas de la asignatura se entregan con una cabecera que incluye nombre, DNI y
-correo electrónico. En este repositorio esos dos últimos campos están vacíos.
 
 La primera práctica consistía únicamente en imprimir esos datos por pantalla, así que
 no se incluye aquí.
