@@ -97,3 +97,46 @@ por el precompilador de la UNED.
 
 La primera práctica consistía únicamente en imprimir esos datos por pantalla, así que
 no se incluye aquí.
+
+---
+
+## Ejercicios — Bloque II
+
+Los ejercicios sin resolver del bloque II del libro (pág. 281), después del tema 10.
+Aquí ya aparecen subprogramas, estructuras (`struct`), enumerados, formaciones de
+caracteres (strings) y vectores booleanos usados como conjuntos.
+
+| Fichero | Qué hace | Lo que practica |
+|---|---|---|
+| [`09-numeros-perfectos.cpp`](ejercicios/09-numeros-perfectos.cpp) | Función booleana que dice si un número es perfecto + lista de perfectos hasta N | Separación función / programa principal, acumulador independiente del índice |
+| [`10-numeros-romanos.cpp`](ejercicios/10-numeros-romanos.cpp) | Traductor de romano a entero + comparador de dos romanos | Formación de caracteres, comparación por posición (regla del vecino), paso de parámetros por referencia |
+| [`11-texto-vocales-consonantes.cpp`](ejercicios/11-texto-vocales-consonantes.cpp) | Cuenta palabras con N o más vocales distintas y M o más consonantes distintas en un texto terminado en punto | Vector booleano como conjunto (`letras[26]`), aritmética sobre `char` (`c - 'a'`), reset por palabra |
+| [`12-aparcamiento.cpp`](ejercicios/12-aparcamiento.cpp) | Gestor de un aparcamiento con 15 plazas pequeñas y 10 grandes: entrada, salida, ver estado | TAD como `struct`, menú con `switch` y bucle, fallback de plaza pequeña a grande |
+
+---
+
+## Prácticas — PEC3
+
+### [`pec3-calendario.cpp`](practicas/pec3-calendario.cpp) — Hoja de calendario de un mes
+
+Imprime la hoja de calendario de un mes y año del rango 1601..3000, con formato
+exacto a la figura 9 del enunciado:
+
+```
+ABRIL                  2026
+===========================
+LU  MA  MI  JU  VI | SA  DO
+===========================
+ ..  ..  1   2   3 |  4   5
+ 6   7   8   9  10 | 11  12
+13  14  15  16  17 | 18  19
+20  21  22  23  24 | 25  26
+27  28  29  30  .. | ..  ..
+```
+
+El día de la semana del 1 del mes se calcula con la **fórmula de Zeller** (versión
+gregoriana), con el ajuste de que enero y febrero se tratan como meses 13 y 14 del
+año anterior. El programa valida el rango del año (1601..3000) y no imprime nada si
+cae fuera. El bucle de filas es un `do...while` con dos condiciones:
+`fila <= 6 && dia_inicio <= ultimo_dia`, que para cuando el mes se acaba sin
+imprimir una fila vacía de más.
